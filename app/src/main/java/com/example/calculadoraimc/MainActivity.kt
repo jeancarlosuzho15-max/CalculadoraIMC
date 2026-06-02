@@ -176,6 +176,7 @@ fun PantallaResultado(
     val categoria: String
     val colorCategoria: Color
 
+    // Clasificacion del IMC y color segun la categoria
     when {
         imc < 18.5 -> {
             categoria = "Bajo peso"
