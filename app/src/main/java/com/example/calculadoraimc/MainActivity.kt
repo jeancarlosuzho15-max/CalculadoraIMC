@@ -41,6 +41,8 @@ fun CalculadoraIMCApp() {
             PantallaIngreso(
                 onCalcular = { nombre, imc ->
                     val nombreSeguro = Uri.encode(nombre)
+
+                    // Navegacion enviando el nombre y el IMC como parametros
                     navController.navigate("resultado/$nombreSeguro/$imc")
                 }
             )
