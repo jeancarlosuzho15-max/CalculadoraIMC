@@ -72,6 +72,7 @@ fun CalculadoraIMCApp() {
 fun PantallaIngreso(
     onCalcular: (String, Float) -> Unit
 ) {
+    // Estados para guardar los datos ingresados por el usuario
     var nombre by remember { mutableStateOf("") }
     var peso by remember { mutableStateOf("") }
     var altura by remember { mutableStateOf("") }
