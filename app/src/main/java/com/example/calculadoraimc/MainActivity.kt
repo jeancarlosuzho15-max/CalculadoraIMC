@@ -136,6 +136,8 @@ fun PantallaIngreso(
                 val pesoNumero = peso.toFloatOrNull()
                 val alturaNumero = altura.toFloatOrNull()
 
+                // Validacion para permitir solo valores numericos mayores a cero
+
                 if (pesoNumero != null && alturaNumero != null && pesoNumero > 0 && alturaNumero > 0) {
                     val imc = pesoNumero / (alturaNumero * alturaNumero)
 
